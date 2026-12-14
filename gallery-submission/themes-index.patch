@@ -1,0 +1,14 @@
+diff --git a/themes/index.html b/themes/index.html
+--- a/themes/index.html
++++ b/themes/index.html
+@@ -38,6 +38,10 @@
+   <a href="https://github.com/DavidSom-IT/amstrad-cpc464"><img src="/assets/themes/amstrad-cpc464.webp" alt="Amstrad CPC 464 theme" loading="lazy" decoding="async" /></a>
+   <figcaption><a href="https://github.com/DavidSom-IT/amstrad-cpc464">Amstrad CPC 464</a></figcaption>
+ </figure>
++<figure class="themes__theme">
++  <a href="https://github.com/yourksatra/anime-bunny-girl-theme"><img src="/assets/themes/anime-bunny-girl.webp" alt="Anime Bunny Girl theme" loading="lazy" decoding="async"></a>
++  <figcaption><a href="https://github.com/yourksatra/anime-bunny-girl-theme">Anime Bunny Girl</a></figcaption>
++</figure>
+ <figure class="themes__theme">
+   <a href="https://github.com/anuj-kosambi/omarchy-apexer-theme"><img src="/assets/themes/apexer.webp" alt="Apexer theme" loading="lazy" decoding="async"></a>
+   <figcaption><a href="https://github.com/anuj-kosambi/omarchy-apexer-theme">Apexer</a></figcaption>
