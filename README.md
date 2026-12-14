@@ -2,6 +2,12 @@
 
 A dark Omarchy desktop theme with a black background and blue accents.
 
+## Screenshots
+
+![Alacritty showing the terminal palette beside Neovim editing colors.toml](gallery-submission/anime-bunny-girl.webp)
+
+![Omarchy desktop with the Anime Bunny Girl wallpaper, status bar, and dock](preview-desktop.webp)
+
 ## Install the desktop theme
 
 ```bash
